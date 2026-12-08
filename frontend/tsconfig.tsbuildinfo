@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/briefdocument.tsx","./src/components/citationbadge.tsx","./src/components/factcheckpanel.tsx","./src/components/historyview.tsx","./src/components/timelinepanel.tsx"],"version":"5.9.3"}

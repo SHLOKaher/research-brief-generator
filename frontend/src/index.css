@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.brief-paper {
+  box-shadow: 0 2px 6px rgba(42, 12, 27, 0.06), 0 18px 40px -16px rgba(42, 12, 27, 0.16);
+}
+
+.dark .brief-paper {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45), 0 18px 40px -14px rgba(0, 0, 0, 0.7);
+}
+
+.hero-cherry-bg {
+  background: radial-gradient(circle at 20% 25%, rgba(190, 44, 85, 0.35), transparent 52%),
+    radial-gradient(circle at 82% 72%, rgba(255, 224, 235, 0.16), transparent 48%),
+    linear-gradient(135deg, #2A0C1B 0%, #44132B 52%, #2A0C1B 100%);
+}
